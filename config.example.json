@@ -1,0 +1,7 @@
+{
+  "width": 640,
+  "height": 360,
+  "interval_seconds": 1.0,
+  "frames": 60,
+  "output_dir": "frames"
+}
